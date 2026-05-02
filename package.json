@@ -1,0 +1,14 @@
+{
+  "name": "oxfmt-bug",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:root": "oxfmt --check",
+    "check:nested": "oxfmt --check --config configs/oxfmt.config.ts"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.47.0"
+  },
+  "packageManager": "pnpm@10.0.0"
+}
